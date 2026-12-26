@@ -13,7 +13,7 @@ São **6 seções** na home:
 5. dúvidas e contatos;
 6. chamada final.
 
-O conteúdo estático é renderizado no servidor. Só os vídeos e as filas de modalidades são Client Components. Os MP4 não entram no HTML inicial: cada vídeo mostra uma capa e só recebe o arquivo depois do clique.
+O conteúdo estático é renderizado no servidor. Só os vídeos, as filas de modalidades e o menu do celular são Client Components. Os MP4 não entram no HTML inicial: cada vídeo mostra uma capa e só recebe o arquivo depois do clique.
 
 Quando a API de modalidades não responde, a vitrine usa o catálogo de fallback auditado pelo `contrato:check`. Quando a API de planos falha ou responde com uma grade inválida, a comparação de planos some por inteiro; a página nunca inventa plano, capacidade ou preço.
 

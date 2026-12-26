@@ -1,3 +1,5 @@
+import Icone from './Icone'
+
 const questions = [
   ['É de graça para jogar?', 'É. Você cria a conta, entra em partidas e usa tudo sem pagar. O valor que aparece na partida é a sua parte da quadra. Quem assina o Só+1 é o dono do espaço.'],
   ['Como eu pago a minha parte?', 'Direto para quem organizou, por Pix. O app divide o valor pelas vagas e mostra a chave para quem já entrou. O Só+1 não recebe esse dinheiro.'],
@@ -22,8 +24,8 @@ export default function FAQSection() {
         <div className="contact-box" id="contato">
           <div><h3>Ficou alguma dúvida? Fale com a gente</h3><p>Tem quadra e quer ver o painel antes de assinar? Mostramos para você.</p></div>
           <div className="actions">
-            <a className="button button-primary" href="https://wa.me/553591722707?text=Oi!%20Vim%20pelo%20site%20do%20S%C3%B3%2B1.">Chamar no WhatsApp</a>
-            <a className="button button-secondary" href="mailto:empresa.so.mais.um@gmail.com">Mandar e-mail</a>
+            <a className="button button-primary" href="https://wa.me/553591722707?text=Oi!%20Vim%20pelo%20site%20do%20S%C3%B3%2B1."><Icone nome="whatsapp" />Chamar no WhatsApp</a>
+            <a className="button button-secondary" href="mailto:empresa.so.mais.um@gmail.com"><Icone nome="email" />Mandar e-mail</a>
           </div>
         </div>
       </div>

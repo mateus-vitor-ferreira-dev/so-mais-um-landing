@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import Image from 'next/image'
+import MenuCelular from './MenuCelular'
 
 const links = [
   ['Para jogar', 'jogar'],
@@ -22,6 +23,7 @@ export default function Navbar({ legal = false }: { legal?: boolean }) {
         </nav>
         <a className="header-login" href="https://app.so-mais-um.com/login">Entrar</a>
         <a className="button button-primary" href="https://app.so-mais-um.com/register">Criar conta</a>
+        <MenuCelular links={links.map(([label, id]) => ({ label, href: `${prefix}#${id}` }))} />
       </div>
     </header>
   )
