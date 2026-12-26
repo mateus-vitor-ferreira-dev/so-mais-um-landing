@@ -20,9 +20,9 @@ const inter = Inter({
 // assim quando o rename varreu o resto da pilha (api#418): a copy é "partida",
 // mas quem procura no Google digita "pelada". Termo de busca não é copy.
 export const metadata: Metadata = {
-  title: 'Só+1 — Encontre sua partida hoje',
+  title: 'Só+1: ache um jogo ou encha a sua quadra',
   description:
-    'Plataforma gratuita para jogadores: encontre partidas abertas, sorteie times e avalie jogadores. Do beach tennis ao futsal, do jogo da semana ao campeonato, tudo em um lugar.',
+    'Encontre partidas com vaga perto de você, em 12 modalidades. Para donos de quadra: agenda, turmas, mensalidades e estoque num painel só.',
   keywords: [
     'pelada', 'futebol', 'society', 'futsal', 'quadras esportivas',
     'organização de partidas', 'sorteio de times', 'beach tennis',
@@ -30,16 +30,16 @@ export const metadata: Metadata = {
     'handebol', 'esportes Lavras', 'app esportes',
   ],
   openGraph: {
-    title: 'Só+1 — Encontre sua partida hoje',
-    description: 'Plataforma gratuita para jogadores: organize partidas, sorteie times e avalie jogadores. 12 modalidades, do futsal ao beach tennis.',
+    title: 'Só+1: ache um jogo ou encha a sua quadra',
+    description: 'Encontre partidas com vaga perto de você, em 12 modalidades. Para donos de quadra: agenda, turmas, mensalidades e estoque num painel só.',
     type: 'website',
     url: 'https://so-mais-um.com',
     siteName: 'Só+1',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Só+1 — Encontre sua partida hoje',
-    description: 'Plataforma gratuita para jogadores: organize partidas, sorteie times e avalie jogadores.',
+    title: 'Só+1: ache um jogo ou encha a sua quadra',
+    description: 'Encontre partidas com vaga perto de você e cuide do seu espaço esportivo em um painel só.',
   },
   // Os ícones não são declarados aqui de propósito: quem os define são os
   // arquivos `icon.svg`, `apple-icon.png` e `favicon.ico` deste diretório, pela
