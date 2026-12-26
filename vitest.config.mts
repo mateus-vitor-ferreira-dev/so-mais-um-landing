@@ -1,6 +1,5 @@
 import { defineConfig, coverageConfigDefaults } from 'vitest/config'
 import react from '@vitejs/plugin-react'
-import tsconfigPaths from 'vite-tsconfig-paths'
 
 /**
  * Configuração do Vitest.
@@ -11,15 +10,15 @@ import tsconfigPaths from 'vite-tsconfig-paths'
  * (`node_modules/next/dist/docs/01-app/02-guides/testing/vitest.md`).
  *
  * `.mts` de propósito: o `package.json` não declara `"type": "module"`, então
- * um `vitest.config.ts` seria lido como CommonJS e o `import` quebraria.
+ * um `vitest.config.ts` seria lido como CommonJS e o `import` quebraria. O Vite
+ * atual resolve os aliases do tsconfig nativamente.
  */
 export default defineConfig({
   plugins: [
-    // Sem isto, o alias `@/*` do tsconfig não existe dentro do teste e todo
-    // import de componente falha em "Failed to resolve import".
-    tsconfigPaths(),
     react(),
   ],
+
+  resolve: { tsconfigPaths: true },
 
   test: {
     // jsdom dá ao teste um DOM de mentira — sem ele não há document para a

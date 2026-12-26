@@ -42,8 +42,8 @@ promessa mais cara da página, feita para quem vai pagar assinatura. O painel
 devolve `totalPlaces`, `totalCourts`, `activeEvents` e `pendingRequests`.
 Nenhuma veio de má-fé: vieram de escrever a copy sem abrir o código.
 
-O `npm run contrato:check` já trava o que é enumerável — as 12 modalidades e as
-6 tags, contra `GET /sports` e `GET /review-tags`. Ele não alcança frase em
+O `npm run contrato:check` já trava o que é enumerável — as 12 modalidades,
+contra `GET /sports`, e a issue do que a página diz que ainda não existe. Ele não alcança frase em
 prosa, e é essa metade que este item cobre. Ver landing#49.
 
 Se o PR não muda afirmação nenhuma, escreva "nenhuma" e siga.
