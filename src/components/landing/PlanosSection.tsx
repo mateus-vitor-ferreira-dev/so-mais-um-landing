@@ -26,7 +26,7 @@ export default function PlanosSection({ grade }: { grade: GradeDePlanos | null }
         <thead><tr><td />{grade.planos.map((plan) => <th key={plan.nome} scope="col">{plan.nome.replace(/^Só\+1\s+/i, '')}</th>)}</tr></thead>
         <tbody>
           {featureRows.map(([label, feature]) => (
-            <tr key={feature}>
+            <tr key={label}>
               <th scope="row">{label}</th>
               {grade.planos.map((plan) => <td key={plan.nome}><Availability available={feature === 'BASE' || plan.funcionalidades.includes(feature)} /></td>)}
             </tr>

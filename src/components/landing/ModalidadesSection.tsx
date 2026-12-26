@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react'
 import type { Sport } from '@/lib/sports'
+import Icone from './Icone'
 import IconeModalidade from './IconeModalidade'
 
 function SportList({ sports, hidden = false }: { sports: Sport[]; hidden?: boolean }) {
@@ -106,7 +107,7 @@ export default function ModalidadesSection({ sports }: { sports: Sport[] }) {
     <section id="modalidades" className="landing-section">
       <div className="page-width modalities-heading">
         <h2>Doze jeitos de entrar em quadra</h2>
-        <button type="button" className="pause-button" aria-pressed={paused} onClick={togglePause}>{paused ? 'Continuar' : 'Pausar'}</button>
+        <button type="button" className="pause-button" aria-pressed={paused} onClick={togglePause}><Icone nome={paused ? 'continuar' : 'pausar'} /><span>{paused ? 'Continuar' : 'Pausar'}</span></button>
       </div>
       <div
         ref={tracksRef}
