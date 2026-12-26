@@ -18,7 +18,7 @@ export default function PlayerSection() {
       <div className="page-width">
         <h2>Seu próximo jogo só precisa de você</h2>
         <div className="player-grid">
-          <VideoPlayer number={2} title="Falta só um" duration="45 s" posterAlt="Raquete e bolas de beach tennis na areia" transcript={transcript} />
+          <VideoPlayer number={2} title="Falta só um" duration="45 s" posterAlt="Dupla jogando beach tennis à noite" transcript={transcript} />
           <ol className="steps">
             <li><h3>Ache</h3><p>Escolha o esporte e até onde você topa ir. A lista mostra dia, quadra, valor e quantas vagas faltam.</p></li>
             <li><h3>Entre</h3><p>Um toque e a vaga é sua. Você recebe um aviso quando o jogo lota ou muda.</p></li>
