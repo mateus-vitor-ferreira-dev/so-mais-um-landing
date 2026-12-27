@@ -5,6 +5,7 @@ import LandingPage from '@/app/page'
 import { metadata } from '@/app/layout'
 import FAQSection from './FAQSection'
 import Navbar from './Navbar'
+import OwnerSection from './OwnerSection'
 import Footer from './Footer'
 
 vi.mock('next/font/google', () => ({ Inter: () => ({ variable: '' }) }))
@@ -54,7 +55,8 @@ describe('contratos da nova landing', () => {
   })
 
   it('mantém os contatos aprovados', () => {
-    render(<><FAQSection /><Footer /></>)
+    render(<><OwnerSection grade={null} /><FAQSection /><Footer /></>)
+    expect(screen.getByRole('link', { name: 'Cadastrar meu espaço' })).toHaveAttribute('href', 'https://wa.me/553591722707?text=Oi!%20Quero%20cadastrar%20meu%20espa%C3%A7o%20no%20S%C3%B3%2B1.')
     expect(screen.getByRole('link', { name: 'Chamar no WhatsApp' })).toHaveAttribute('href', 'https://wa.me/553591722707?text=Oi!%20Vim%20pelo%20site%20do%20S%C3%B3%2B1.')
     expect(screen.getByRole('link', { name: 'Mandar e-mail' })).toHaveAttribute('href', 'mailto:empresa.so.mais.um@gmail.com')
     expect(screen.getByRole('link', { name: 'Instagram' })).toHaveAttribute('href', 'https://www.instagram.com/so_mais1_oficial/')
