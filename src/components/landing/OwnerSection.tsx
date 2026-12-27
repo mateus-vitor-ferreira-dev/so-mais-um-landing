@@ -13,7 +13,8 @@ export default function OwnerSection({ grade }: { grade: GradeDePlanos | null })
             <h2>Sua terça à noite não precisa ficar vazia</h2>
             <p>Os jogadores acham a sua quadra pelo app. Você cuida de agenda, turmas, mensalidades, day use e estoque num painel só.</p>
             <div className="actions">
-              <a className="button button-primary" href={grade?.parceiroUrl ?? 'https://app.so-mais-um.com/seja-parceiro'}>Cadastrar meu espaço</a>
+              {/* /seja-parceiro só abre com convite: sem ele, o dono caía em "Convite inválido" */}
+              <a className="button button-primary" href="https://wa.me/553591722707?text=Oi!%20Quero%20cadastrar%20meu%20espa%C3%A7o%20no%20S%C3%B3%2B1.">Cadastrar meu espaço</a>
               <a className="button button-secondary" href="#contato">Falar com a gente</a>
             </div>
           </div>
