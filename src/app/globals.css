@@ -153,6 +153,13 @@ p { max-width: 62ch; margin: 0; text-wrap: pretty; }
 .legal-document a, .legal-links a { color: var(--primary); text-underline-offset: 3px; }
 .legal-links { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--border); }
 
+.error-body { font: 400 1.0625rem/1.6 system-ui, sans-serif; }
+.error-main { display: grid; min-height: 100svh; align-items: center; padding-block: 48px; background: var(--surface-soft); }
+.error-content { max-width: 42rem; }
+.error-content h1 { margin-top: 24px; font-size: clamp(2.25rem, 5vw, 3.5rem); }
+.error-content p { margin-top: 20px; color: var(--muted); }
+.error-content button { cursor: pointer; }
+
 @media (max-width: 860px) {
   .site-nav { display: none; }
   .menu-button { display: grid; }
