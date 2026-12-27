@@ -1,10 +1,3 @@
-/**
- * O desenho de cada modalidade (web#511).
- *
- * Até aqui nove das doze eram o emoji do `iconFallback`, e a aparência da grade
- * dependia da fonte de quem visitava. O `contrato:check` confere as chaves do
- * `DESENHOS` contra a api; este arquivo confere o que chega à tela.
- */
 import { describe, it, expect } from 'vitest'
 import { render } from '@testing-library/react'
 import { FALLBACK_SPORTS } from '@/lib/sports'
@@ -23,22 +16,10 @@ describe('IconeModalidade', () => {
     expect(container.textContent).toBe('')
   })
 
-  it('não repete id de gradiente quando o mesmo ícone aparece duas vezes', () => {
-    const { container } = render(
-      <>
-        <IconeModalidade icon="beach-tennis" />
-        <IconeModalidade icon="beach-tennis" />
-      </>,
-    )
-
-    const ids = [...container.querySelectorAll('[id]')].map((el) => el.id)
-    expect(ids.length).toBeGreaterThan(0)
-    expect(new Set(ids).size).toBe(ids.length)
-    // E toda referência aponta para um id que existe.
-    for (const el of container.querySelectorAll('[fill^="url(#"], [clip-path^="url(#"]')) {
-      const ref = (el.getAttribute('fill') ?? el.getAttribute('clip-path') ?? '').slice(5, -1)
-      if (ref) expect(ids).toContain(ref)
-    }
+  it('usa viewBox 24 e currentColor, sem gradientes nem cores fixas', () => {
+    const { container } = render(<IconeModalidade icon="beach-tennis" />)
+    expect(container.querySelector('svg')).toHaveAttribute('viewBox', '0 0 24 24')
+    expect(container.innerHTML).not.toMatch(/linearGradient|radialGradient|#[0-9a-f]{3,8}/i)
   })
 
   it('desenha uma bola neutra, e não nada, para modalidade que ainda não tem desenho', () => {
